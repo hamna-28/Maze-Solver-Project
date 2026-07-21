@@ -360,7 +360,7 @@ copies or substantial portions of the Software.
 
 ## 📞 Support
 
-For support, email: your.email@example.com
+For support, email: hamna3429@gmail.com
 
 ## 🔮 Future Improvements
 
